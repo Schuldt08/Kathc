@@ -1,0 +1,9 @@
+[*.go]
+indent_style = space
+indent_size = 4
+[*.c]
+indent_style = space
+indent_size = 4
+[*.kath]
+indent_size = 4
+indent_style = space
